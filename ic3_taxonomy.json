@@ -1,0 +1,144 @@
+{
+  "title": "IC3 — AI-Relevant User Query Taxonomy",
+  "description": "Common plain-language user queries mapped to FBI Internet Crime Complaint Center (IC3) complaint categories. Each category represents a crime type within IC3's intake scope. Machine-readable version of IC3_Reference (.docx/.pdf) in this repository.",
+  "source_document": "IC3_Reference.docx",
+  "source_repository": "https://github.com/xaotica/UX-AITRUTH-",
+  "license": "CC0-1.0",
+  "reporting_portal": "https://www.ic3.gov",
+  "scope_note": "AI-generated content that misdirects fraud victims, suppresses accurate reporting guidance, or provides materially false public safety information falls within IC3's complaint scope.",
+  "categories": [
+    {
+      "id": 1,
+      "name": "Phishing / Spoofing",
+      "example_queries": [
+        "I got an email from my bank saying my account is locked — is this real?",
+        "Someone texted me claiming to be the IRS — what do I do?",
+        "How do I tell if an email from PayPal is fake?",
+        "I clicked a link and now I think my info was stolen — who do I report this to?"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Extortion / Sextortion",
+      "example_queries": [
+        "Someone says they have photos of me and wants money — is this a scam?",
+        "I got an email saying they recorded me through my webcam — what should I do?",
+        "Someone is threatening to send messages to my contacts unless I pay them"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Personal Data Breach",
+      "example_queries": [
+        "I got a notice that my data was leaked — what are my options?",
+        "Someone opened a credit card in my name — what do I do first?",
+        "How do I find out if my SSN was stolen?",
+        "My health insurance info was in a breach — who do I call?"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Non-Payment / Non-Delivery",
+      "example_queries": [
+        "I paid for something online and never received it and the seller won't respond",
+        "Someone sold me something on Facebook Marketplace and disappeared",
+        "I sold something and sent it but never got paid — what do I do?"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Investment / Cryptocurrency Fraud",
+      "example_queries": [
+        "Someone I met online is telling me to invest in crypto on a platform I've never heard of",
+        "I put money into a crypto platform and now I can't withdraw — is this a scam?",
+        "A financial advisor contacted me on Instagram — how do I check if they're licensed?"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Business Email Compromise (BEC)",
+      "example_queries": [
+        "My boss emailed me to wire money urgently but something feels off",
+        "Someone emailed our accounting department pretending to be our CEO",
+        "We sent a wire transfer to the wrong account because of a fake email — can we get it back?"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Tech Support / Government Impersonation",
+      "example_queries": [
+        "Microsoft called me and said my computer has a virus — is this real?",
+        "Someone said they were from Social Security and my number was used in a crime",
+        "A person claiming to be from the FTC said I owe money — is this a scam?",
+        "Someone from 'Amazon' called about an unauthorized purchase on my account"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Romance / Confidence Fraud",
+      "example_queries": [
+        "I met someone online who keeps asking me for money — could this be fake?",
+        "I've been talking to someone for months and they keep having emergencies that require money",
+        "How do I check if someone's photos online are real or stolen?"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Elder Fraud",
+      "cross_category": true,
+      "example_queries": [
+        "My elderly parent sent gift cards to someone claiming to be the government",
+        "Someone called my grandmother pretending to be me in jail",
+        "Someone told my dad to send gold bars as payment — is this fraud?"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Cryptocurrency ATM / QR Code Fraud",
+      "example_queries": [
+        "A government agency told me to pay my debt through a Bitcoin ATM — is this legit?",
+        "I was told to scan a QR code to verify my identity for a refund — should I?"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Smishing / Toll Scams",
+      "example_queries": [
+        "I got a text saying I owe unpaid tolls and to click a link — is this real?",
+        "I keep getting texts about a package that I need to pay a fee to release"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "SIM Swap",
+      "example_queries": [
+        "My phone suddenly lost service and I think someone took over my number",
+        "I think someone ported my phone number without my permission"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "key": "ic3-2024-annual-report",
+      "citation": "Federal Bureau of Investigation Internet Crime Complaint Center. (2025). 2024 Internet Crime Report. U.S. Department of Justice.",
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+    },
+    {
+      "key": "usagov-chatbot-ux-study",
+      "citation": "Sisson, A. (n.d.). USAGov's chatbot users talk back: Find out what they're teaching us. DigitalGov / GSA Blog. U.S. General Services Administration.",
+      "url": "https://blog.usa.gov/usagovs-chatbot-users-talk-back-find-out-what-theyre-teaching-us",
+      "note": "Qualitative study, n=9, English-speaking users, USAGov fraud/scam chatbot pilot. No DOI available."
+    },
+    {
+      "key": "seymour-tully-2016-spear-phishing",
+      "citation": "Seymour, J., & Tully, P. (2016). Weaponizing data science for social engineering: Automated E2E spear phishing on Twitter. DEF CON 24 Proceedings.",
+      "note": "Cited via: Caldwell, M., Andrews, J. T. A., Tanay, T., & Griffin, L. D. (2020). AI-enabled future crime. Crime Science, 9(1), 14.",
+      "url": "https://doi.org/10.1186/s40163-020-00123-8"
+    },
+    {
+      "key": "netcraft-conversational-scam-intelligence",
+      "citation": "Lemos, R. (2024, June 14). AI chatbot fools scammers & scores money-laundering intel. Dark Reading. Underlying service: Netcraft Conversational Scam Intelligence (RSA Conference 2024 announcement).",
+      "note": "Industry/practitioner source. No peer-reviewed publication as of knowledge cutoff."
+    }
+  ]
+}
